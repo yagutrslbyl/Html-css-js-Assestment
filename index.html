@@ -1,11 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assessment</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-    
+
+  <nav class="navbar">
+
+    <div class="logo">
+        <img src="https://i.pinimg.com/736x/25/99/f1/2599f12c372a98fb4f4f8c2406bcf01d.jpg" alt="Logo" />
+    </div>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="hamburger">
+      ☰
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+  </nav>
+  <section class="products">
+
+  <div class="card">
+
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+         alt="Shoes">
+
+    <div class="card-content">
+
+      <span class="tag">Sneakers</span>
+
+      <h2>Nike Air Max</h2>
+
+      <p>
+        Comfortable and stylish sneakers for everyday use.
+      </p>
+
+      <button>Buy Now</button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="pricing">
+
+  <div class="price-card">
+
+    <h2>Basic</h2>
+    <h3>$9/month</h3>
+
+    <ul>
+      <li>5 Products</li>
+      <li>Email Support</li>
+      <li>Basic Analytics</li>
+    </ul>
+
+    <button>Choose Plan</button>
+
+  </div>
+
+  <div class="price-card recommended">
+
+    <span class="badge">Recommended</span>
+
+    <h2>Pro</h2>
+    <h3>$29/month</h3>
+
+    <ul>
+      <li>50 Products</li>
+      <li>Priority Support</li>
+      <li>Advanced Analytics</li>
+    </ul>
+
+    <button>Choose Plan</button>
+
+  </div>
+
+  <div class="price-card">
+
+    <h2>Enterprise</h2>
+    <h3>$99/month</h3>
+
+    <ul>
+      <li>Unlimited Products</li>
+      <li>24/7 Support</li>
+      <li>Custom Features</li>
+    </ul>
+
+    <button>Choose Plan</button>
+
+  </div>
+
+</section>
+
+<section class="gallery">
+
+  <div class="gallery-item">
+
+    <img
+      src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+      alt=""
+    >
+
+    <div class="overlay">
+      Sneakers
+    </div>
+
+  </div>
+
+  <div class="gallery-item">
+
+    <img
+      src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+      alt=""
+    >
+
+    <div class="overlay">
+      Watch
+    </div>
+
+  </div>
+
+  <div class="gallery-item">
+
+    <img
+      src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+      alt=""
+    >
+
+    <div class="overlay">
+      Headphones
+    </div>
+
+  </div>
+
+</section>
+
+<button class="tooltip-btn" data-tooltip="Click to submit">
+  Submit
+</button>
+
+
+<div class="accordion">
+
+  <input type="checkbox" id="q1">
+
+  <label for="q1">Shipping Info</label>
+
+  <div class="content">
+    Delivery takes 3-5 days.
+  </div>
+
+</div>
+
+<div class="spinner"></div>
+
 </body>
 </html>
